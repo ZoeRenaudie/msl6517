@@ -72,9 +72,46 @@ Pour chaque aspect du dispositif, demandez-vous :
 - un article sur la médiation culturelle qui ne parle jamais de *documentation* (métadonnées, inventaire, fiches-objets, gestion des données).
 - citer un auteur sans avoir lu le texte. En cas de doute, citez la source secondaire explicitement.
 
+## 7. Présentation du plan
 
+Pour cet exercice, seul le plan est attendu : c'est-à-dire la structure (le « squelette ») de votre argumentation, sans texte rédigé.
 
+Si vous avez déjà commencé à rédiger, gardez ces éléments pour la suite : ne les incluez pas dans ce devoir.
 
+**Ce que vous devez remettre** : le plan détaillé de votre futur article, présenté de manière hiérarchisée, sur le modèle suivant :
 
+Le plan se présente sous forme hiérarchisée, sur le modèle suivant :
 
+**Introduction**
 
+**1. Titre de la première partie**
+
+- 1.1
+  - a.
+  - b.
+- 1.2
+  - a.
+  - b.
+- 1.3
+  - a.
+  - b.
+
+**2. Titre de la deuxième partie**
+
+- 2.1
+  - a.
+  - b.
+- 2.2
+  - a.
+  - b.
+
+**Conclusion**
+
+attention : le nombre de parties et de sous-points dépend de votre sujet : adaptez librement.
+
+**Critères d'évaluation du plan**
+
+- Chaque partie porte un titre court qui indique son contenu (et non « Partie 1 »).
+- Les sous-parties (1.1, 1.2…) annoncent l'idée ou l'argument développé, en une ligne maximum.
+- Les sous-points (a., b. ...) vous permettent de préciser quelles notions vous allez utiliser, quelles sources ou concepts vous allez appeler et dans quel ordre... 
+- La logique d'ensemble est lisible : on comprend, rien qu'en lisant le plan, comment vous allez répondre à la problématique.
