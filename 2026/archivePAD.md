@@ -1,5 +1,84 @@
 # Archive des rendus de TD sur le PAD
 
+## 2026-11-23 - TP09
+### Alejandro Cámez
+
+Objet choisi : Livre
+.drawio : https://drive.google.com/file/d/1LeZwVW0Zs7lTOcy5c3RZShI2daIWwxdo/view?usp=sharing
+.png : https://drive.google.com/file/d/1hYosVrlhLHNFEnYgGhvRL5g8Y6WHhazm/view?usp=sharing
+
+Les champs jaunes sont complètement séparés des champs violets. Toutefois, lors de l’exportation en PNG ça donne l’impression qu’ils se croisent avec l’un des rectangles inférieurs. Ils restent néanmoins indépendants les uns des autres.
+
+Justification des éléments et identifiants : 
+LinguisticObject - DocumentsTextual content carried by a physical or digital object. https://linked.art/model/document/
+aat:300028051 - Livres
+Art & Architecture Thesaurus (AAT) du Getty Research Institute.
+Le format de la date dans la section "Timespan" est ISO 8601 ("xsd:dateTime" profile of ISO8601.)
+[super]
+
+### Marie-Hélène L'Heureux
+Je croyais qu'il fallait écrire la description en JSON-LD ! C'est ce que j'ai fait (avec l'aide de mon conjoint). :( Je n'ai pas fait la bonne chose.  J'ai passé une bonne heure à écrire la description en JSON. C'est ce que j'avais cru comprendre de Linked Art.
+
+J'avais choisi ma tasse egO :
+https://docs.google.com/document/d/13vEGmxIgocE-z3rZlVjiSuTUijpSDKtwHvryhnVN8rw/edit?tab=t.0
+
+Alors zéro pour moi. Je me souviens de l'exemple montré en cours la semaine dernière, mais clairement, le lien ne s'est pas fait et j'ai pas compris.  Lire le site au complet de Linked Art prend pas mal de temps, je n'ai pas compris. Si j'ai un peu de temps demain (ce dont je doute), j'essaierai de faire un croquis à la main pour montrer en classe.
+[Tu n'auras pas zero pour avoir fait du Json Ld mais j'ai bien dit à la fin du cours : vous n'avez pas à le faire en JSON LD, vous pouvez juste faire le schéma ;) ] 
+[pas acces au fichier]
+Oui, je me suis souvenu après que tu nous avais montré un schéma à la fin du cours :( Tu devrais avoir accès au fichier.
+
+### Lise Gueibe
+Objet choisi : ma montre
+https://drive.google.com/file/d/1orYv1qxylk-3ZwaokxFBczVxQl1TKX49/view?usp=sharing 
+[super]
+
+### Anne-Sophie Desbiens 
+Objet choisi: Ma poupée faite à la main
+https://drive.google.com/file/d/1NfJ8VOmOFw4jrLAnkLJZmazUVjlqrSF7/view?usp=sharing 
+J'ai essayé de représenter aussi la chaine de provenance/transfert de mon objet (passage de la fabrication par ma grande tante à ma mère, puis à moi), j'espère que ça fonctionne :)
+[oh wow ! Magnifique]
+
+### Pascale Tétreault
+Objet choisi : https://collections.musee-mccord-stewart.ca/fr/objects/312782/expo-67-hostess?ctx=a1459e859ed4312e08bb5a5a742a0a451085cd8d&idx=15
+Bon, j'espère avoir fait la bonne chose :
+    https://drive.google.com/file/d/1c8gb4eeuGG4VTkXOXBFsWeJpMod_1vng/view?usp=sharing
+Si oui, est-ce que j'ai mis assez d'informations ?
+[oui :)]
+
+### Aziliz Pianezza
+J'ai pris ma montre ? J'avais pas bien compris qu'on pouvait prendre n'importe quel objet.
+https://drive.google.com/file/d/1wYKogf50beaxJWQrB6mjOksWosXdeTQ1/view?usp=sharing
+Sorry for the mess
+[magnifique]
+
+### Angie Charlebois
+J'ai essayé d'utiliser CIDOC-CRM on the side parce que mon objet n'entrait pas vraiment dans la catégorie "art"... mais je crois que ça m'a plus mélangé qu'autre chose! Mais je poserai mes questions demain en classe :)
+https://drive.google.com/file/d/1Sz3fDL301YgnQMABz_dybnNThQgxAvFd/view?usp=sharing
+(j'ai aussi oublier de mettre des guillemets au type of work. Oups)
+[super]
+
+### Sandrine Daignault 
+Objet choisi : Leurre de canard 
+Je me suis appuyé sur le Getty, les exemples sur Linked Art, ainsi que les TPS de mes collègues. Puisque je n'ai pas tout saisi, il y a quelques irrégularités dans le document, mais je les assume! 
+
+https://drive.google.com/file/d/1mdDzISt5ZLqPi76JHpJnwNitDFAlgv0s/view?usp=sharing
+
+[pas acces au fichier]
+
+### Annabelle Fleury
+Objet choisi : Furby (https://collections.mcq.org/objets/779854)
+Je dois avouer qu'il y avait énormément de lecture et de recherche à réaliser pour faire le TP. J'ai « coupé les coins ronds » parce qu'autrement, je serais encore sur le dossier. Cependant, j'ai de la difficulté à comprendre à quoi ce genre d'exercice me sert. Il me manque sûrement un élément ou deux pour pouvoir arriver à bon constat à ce sujet.
+
+J'ai utilisé le logiciel CmapTools et j'ai utilisé le Getty Vocabularies: LOD pour compléter le tout. J'ai effectué trois champs. Je comprends bien comment réaliser l'excercice tout de même.
+
+Désolée si mon travail est en anglais et en français, j'ai été paresseuse de faire quelconque traduction.
+
+https://drive.google.com/file/d/1K-iiZmaHcDoqiulKuf30y1FDGkS7l0XW/view?usp=sharing
+
+[Je ne vous ai pas demandé de faire une modélisation complète mais bien de représenter quelques triplets avec linked art. Encore une fois les TP ne sont pas des exercices à rendu exhaustif. L'intérêt est de vous introduire à la notion du cours suivant et vous permettre d'arriver en cours avec une compréhension sommaire de concepts complexes. Tout ce qu'il y avait à faire c'était parcourir Linked Art pour comprendre comment ça fonctionne, choisir un des schémas et remplacer les données avec les données de votre objet.]
+Parfait, merci. J'ai oublié de mentionné que j'ai effectivement aussi utilisé Linkedart pour réalisé le TP!
+
+
 ## 2026-11-16 - TP8
 
 ### Anne-Sophie Desbiens
